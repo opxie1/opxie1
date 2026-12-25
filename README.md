@@ -12,8 +12,6 @@
 > 你好，我叫谢依森。<br>
 > I like making stuff.
 
-Empirical economics and finance<br>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="hd-research-dark.svg"><img alt="research" src="hd-research-light.svg"></picture>
 
 **Present**
